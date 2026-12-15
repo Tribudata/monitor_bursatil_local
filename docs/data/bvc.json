@@ -2,15 +2,87 @@
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
   "fecha_datos": "2026-12-15",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-15 06:15",
+  "actualizado": "2026-12-15 10:25",
   "zona_horaria": "America/Bogota",
   "especies": [
     {
-      "nemotecnico": "No hay cifras para mostrarte porque no hay movimientos en el mercado.",
-      "emisor": "",
-      "precio": "",
-      "volumen": "",
-      "variacion": "—",
+      "nemotecnico": "ECOPETROL",
+      "emisor": "ECOPETROL",
+      "precio": "2,185.00",
+      "volumen": "9,314,981,610.00",
+      "variacion": "-%",
+      "variacion_valor": null
+    },
+    {
+      "nemotecnico": "PFCIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "69,340.00",
+      "volumen": "1,269,871,140.00",
+      "variacion": "0.32%",
+      "variacion_valor": 0.32
+    },
+    {
+      "nemotecnico": "PFAVAL",
+      "emisor": "GRUPO AVAL ACCIONES Y VALORES",
+      "precio": "575.00",
+      "volumen": "1,020,170,544.00",
+      "variacion": "-0.17%",
+      "variacion_valor": -0.17
+    },
+    {
+      "nemotecnico": "PEI",
+      "emisor": "PEI",
+      "precio": "60,140.00",
+      "volumen": "289,912,420.00",
+      "variacion": "0.10%",
+      "variacion_valor": 0.1
+    },
+    {
+      "nemotecnico": "CIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "82,560.00",
+      "volumen": "276,648,740.00",
+      "variacion": "0.10%",
+      "variacion_valor": 0.1
+    },
+    {
+      "nemotecnico": "PFGRUPOARG",
+      "emisor": "GRUPO ARGOS",
+      "precio": "15,260.00",
+      "volumen": "153,377,440.00",
+      "variacion": "-%",
+      "variacion_valor": null
+    },
+    {
+      "nemotecnico": "GRUPOSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "85,400.00",
+      "volumen": "130,839,320.00",
+      "variacion": "-0.56%",
+      "variacion_valor": -0.56
+    },
+    {
+      "nemotecnico": "PFGRUPSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "58,580.00",
+      "volumen": "98,717,180.00",
+      "variacion": "-0.51%",
+      "variacion_valor": -0.51
+    },
+    {
+      "nemotecnico": "PXTCA",
+      "emisor": "PAREX RESOURCES INC",
+      "precio": "44,680.00",
+      "volumen": "84,892,000.00",
+      "variacion": "-10.43%",
+      "variacion_valor": -10.43
+    },
+    {
+      "nemotecnico": "CELSIA",
+      "emisor": "CELSIA",
+      "precio": "3,980.00",
+      "volumen": "76,367,580.00",
+      "variacion": "-%",
       "variacion_valor": null
     }
   ]
