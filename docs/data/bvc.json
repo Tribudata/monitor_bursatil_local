@@ -2,16 +2,88 @@
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
   "fecha_datos": "2026-12-16",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-16 04:30",
+  "actualizado": "2026-12-16 17:06",
   "zona_horaria": "America/Bogota",
   "especies": [
     {
-      "nemotecnico": "No hay cifras para mostrarte porque no hay movimientos en el mercado.",
-      "emisor": "",
-      "precio": "",
-      "volumen": "",
-      "variacion": "—",
-      "variacion_valor": null
+      "nemotecnico": "ECOPETROL",
+      "emisor": "ECOPETROL",
+      "precio": "2,135.00",
+      "volumen": "53,057,472,025.00",
+      "variacion": "0.95%",
+      "variacion_valor": 0.95
+    },
+    {
+      "nemotecnico": "PFCIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "67,580.00",
+      "volumen": "31,826,120,980.00",
+      "variacion": "-2.06%",
+      "variacion_valor": -2.06
+    },
+    {
+      "nemotecnico": "CEMARGOS",
+      "emisor": "CEMENTOS ARGOS",
+      "precio": "10,000.00",
+      "volumen": "10,196,500,020.00",
+      "variacion": "-0.99%",
+      "variacion_valor": -0.99
+    },
+    {
+      "nemotecnico": "GRUPOSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "85,480.00",
+      "volumen": "9,668,918,340.00",
+      "variacion": "-0.40%",
+      "variacion_valor": -0.4
+    },
+    {
+      "nemotecnico": "GRUPOARGOS",
+      "emisor": "GRUPO ARGOS",
+      "precio": "20,380.00",
+      "volumen": "9,287,361,720.00",
+      "variacion": "-5.65%",
+      "variacion_valor": -5.65
+    },
+    {
+      "nemotecnico": "TERPEL",
+      "emisor": "ORGANIZACION TERPEL",
+      "precio": "19,280.00",
+      "volumen": "7,547,395,860.00",
+      "variacion": "0.63%",
+      "variacion_valor": 0.63
+    },
+    {
+      "nemotecnico": "PFGRUPSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "58,020.00",
+      "volumen": "6,266,283,580.00",
+      "variacion": "-2.94%",
+      "variacion_valor": -2.94
+    },
+    {
+      "nemotecnico": "CIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "83,280.00",
+      "volumen": "5,749,264,280.00",
+      "variacion": "0.10%",
+      "variacion_valor": 0.1
+    },
+    {
+      "nemotecnico": "ISA",
+      "emisor": "ISA INTERCONEXION ELECTRICA",
+      "precio": "24,600.00",
+      "volumen": "5,393,602,040.00",
+      "variacion": "-2.38%",
+      "variacion_valor": -2.38
+    },
+    {
+      "nemotecnico": "PFAVAL",
+      "emisor": "GRUPO AVAL ACCIONES Y VALORES",
+      "precio": "573.00",
+      "volumen": "2,617,398,467.00",
+      "variacion": "-2.05%",
+      "variacion_valor": -2.05
     }
   ]
 }
