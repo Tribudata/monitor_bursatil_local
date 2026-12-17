@@ -1,89 +1,89 @@
 {
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
-  "fecha_datos": "2026-12-16",
+  "fecha_datos": "2026-12-17",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-16 20:47",
+  "actualizado": "2026-12-17 13:52",
   "zona_horaria": "America/Bogota",
   "especies": [
     {
       "nemotecnico": "ECOPETROL",
       "emisor": "ECOPETROL",
-      "precio": "2,135.00",
-      "volumen": "53,057,472,025.00",
-      "variacion": "0.95%",
-      "variacion_valor": 0.95
+      "precio": "2,180.00",
+      "volumen": "57,889,407,015.00",
+      "variacion": "2.11%",
+      "variacion_valor": 2.11
     },
     {
       "nemotecnico": "PFCIBEST",
       "emisor": "Grupo Cibest S.A.",
-      "precio": "67,580.00",
-      "volumen": "31,826,120,980.00",
-      "variacion": "-2.06%",
-      "variacion_valor": -2.06
-    },
-    {
-      "nemotecnico": "CEMARGOS",
-      "emisor": "CEMENTOS ARGOS",
-      "precio": "10,000.00",
-      "volumen": "10,196,500,020.00",
-      "variacion": "-0.99%",
-      "variacion_valor": -0.99
+      "precio": "69,080.00",
+      "volumen": "40,161,976,940.00",
+      "variacion": "2.22%",
+      "variacion_valor": 2.22
     },
     {
       "nemotecnico": "GRUPOSURA",
       "emisor": "GRUPO SURA",
-      "precio": "85,480.00",
-      "volumen": "9,668,918,340.00",
-      "variacion": "-0.40%",
-      "variacion_valor": -0.4
-    },
-    {
-      "nemotecnico": "GRUPOARGOS",
-      "emisor": "GRUPO ARGOS",
-      "precio": "20,380.00",
-      "volumen": "9,287,361,720.00",
-      "variacion": "-5.65%",
-      "variacion_valor": -5.65
-    },
-    {
-      "nemotecnico": "TERPEL",
-      "emisor": "ORGANIZACION TERPEL",
-      "precio": "19,280.00",
-      "volumen": "7,547,395,860.00",
-      "variacion": "0.63%",
-      "variacion_valor": 0.63
+      "precio": "83,620.00",
+      "volumen": "10,494,283,920.00",
+      "variacion": "-2.18%",
+      "variacion_valor": -2.18
     },
     {
       "nemotecnico": "PFGRUPSURA",
       "emisor": "GRUPO SURA",
-      "precio": "58,020.00",
-      "volumen": "6,266,283,580.00",
-      "variacion": "-2.94%",
-      "variacion_valor": -2.94
+      "precio": "57,500.00",
+      "volumen": "8,480,300,580.00",
+      "variacion": "-0.90%",
+      "variacion_valor": -0.9
+    },
+    {
+      "nemotecnico": "CELSIA",
+      "emisor": "CELSIA",
+      "precio": "4,140.00",
+      "volumen": "8,148,425,285.00",
+      "variacion": "0.61%",
+      "variacion_valor": 0.61
     },
     {
       "nemotecnico": "CIBEST",
       "emisor": "Grupo Cibest S.A.",
-      "precio": "83,280.00",
-      "volumen": "5,749,264,280.00",
-      "variacion": "0.10%",
-      "variacion_valor": 0.1
+      "precio": "83,100.00",
+      "volumen": "4,889,538,960.00",
+      "variacion": "-0.22%",
+      "variacion_valor": -0.22
     },
     {
-      "nemotecnico": "ISA",
-      "emisor": "ISA INTERCONEXION ELECTRICA",
-      "precio": "24,600.00",
-      "volumen": "5,393,602,040.00",
-      "variacion": "-2.38%",
-      "variacion_valor": -2.38
+      "nemotecnico": "PFGRUPOARG",
+      "emisor": "GRUPO ARGOS",
+      "precio": "15,280.00",
+      "volumen": "3,470,516,820.00",
+      "variacion": "-0.13%",
+      "variacion_valor": -0.13
+    },
+    {
+      "nemotecnico": "GRUPOARGOS",
+      "emisor": "GRUPO ARGOS",
+      "precio": "20,660.00",
+      "volumen": "2,728,552,740.00",
+      "variacion": "1.37%",
+      "variacion_valor": 1.37
+    },
+    {
+      "nemotecnico": "CEMARGOS",
+      "emisor": "CEMENTOS ARGOS",
+      "precio": "9,990.00",
+      "volumen": "2,571,826,420.00",
+      "variacion": "-0.10%",
+      "variacion_valor": -0.1
     },
     {
       "nemotecnico": "PFAVAL",
       "emisor": "GRUPO AVAL ACCIONES Y VALORES",
-      "precio": "573.00",
-      "volumen": "2,617,398,467.00",
-      "variacion": "-2.05%",
-      "variacion_valor": -2.05
+      "precio": "596.00",
+      "volumen": "2,556,238,115.00",
+      "variacion": "4.01%",
+      "variacion_valor": 4.01
     }
   ]
 }
