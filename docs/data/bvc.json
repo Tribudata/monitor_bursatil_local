@@ -2,88 +2,88 @@
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
   "fecha_datos": "2026-12-18",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-18 13:41",
+  "actualizado": "2026-12-18 17:29",
   "zona_horaria": "America/Bogota",
   "especies": [
-    {
-      "nemotecnico": "PFCIBEST",
-      "emisor": "Grupo Cibest S.A.",
-      "precio": "67,640.00",
-      "volumen": "43,221,721,740.00",
-      "variacion": "-1.97%",
-      "variacion_valor": -1.97
-    },
-    {
-      "nemotecnico": "ECOPETROL",
-      "emisor": "ECOPETROL",
-      "precio": "2,090.00",
-      "volumen": "41,490,426,650.00",
-      "variacion": "-4.35%",
-      "variacion_valor": -4.35
-    },
     {
       "nemotecnico": "GRUPOSURA",
       "emisor": "GRUPO SURA",
       "precio": "81,000.00",
-      "volumen": "10,811,548,800.00",
+      "volumen": "403,468,723,160.00",
       "variacion": "-2.36%",
       "variacion_valor": -2.36
     },
     {
-      "nemotecnico": "CEMARGOS",
-      "emisor": "CEMENTOS ARGOS",
-      "precio": "9,930.00",
-      "volumen": "6,485,187,700.00",
-      "variacion": "-0.70%",
-      "variacion_valor": -0.7
-    },
-    {
-      "nemotecnico": "CELSIA",
-      "emisor": "CELSIA",
-      "precio": "4,055.00",
-      "volumen": "6,245,740,190.00",
-      "variacion": "-4.59%",
-      "variacion_valor": -4.59
-    },
-    {
-      "nemotecnico": "CIBEST",
+      "nemotecnico": "PFCIBEST",
       "emisor": "Grupo Cibest S.A.",
-      "precio": "82,500.00",
-      "volumen": "5,692,994,560.00",
-      "variacion": "-2.02%",
-      "variacion_valor": -2.02
+      "precio": "68,580.00",
+      "volumen": "196,114,723,800.00",
+      "variacion": "-0.61%",
+      "variacion_valor": -0.61
     },
     {
       "nemotecnico": "PFGRUPSURA",
       "emisor": "GRUPO SURA",
-      "precio": "57,900.00",
-      "volumen": "5,433,340,780.00",
-      "variacion": "-1.76%",
-      "variacion_valor": -1.76
+      "precio": "57,000.00",
+      "volumen": "141,066,121,320.00",
+      "variacion": "-3.29%",
+      "variacion_valor": -3.29
     },
     {
-      "nemotecnico": "GRUPOARGOS",
-      "emisor": "GRUPO ARGOS",
-      "precio": "20,300.00",
-      "volumen": "3,363,144,400.00",
-      "variacion": "-3.43%",
-      "variacion_valor": -3.43
+      "nemotecnico": "CIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "79,800.00",
+      "volumen": "59,446,255,360.00",
+      "variacion": "-5.23%",
+      "variacion_valor": -5.23
     },
     {
-      "nemotecnico": "GEB",
-      "emisor": "GRUPO ENERGIA BOGOTA",
-      "precio": "2,630.00",
-      "volumen": "2,941,883,400.00",
-      "variacion": "-2.95%",
-      "variacion_valor": -2.95
+      "nemotecnico": "ECOPETROL",
+      "emisor": "ECOPETROL",
+      "precio": "2,075.00",
+      "volumen": "52,919,152,725.00",
+      "variacion": "-5.03%",
+      "variacion_valor": -5.03
     },
     {
       "nemotecnico": "ISA",
       "emisor": "ISA INTERCONEXION ELECTRICA",
-      "precio": "25,860.00",
-      "volumen": "2,473,647,760.00",
-      "variacion": "-0.15%",
-      "variacion_valor": -0.15
+      "precio": "26,500.00",
+      "volumen": "30,301,039,320.00",
+      "variacion": "2.32%",
+      "variacion_valor": 2.32
+    },
+    {
+      "nemotecnico": "CEMARGOS",
+      "emisor": "CEMENTOS ARGOS",
+      "precio": "9,820.00",
+      "volumen": "13,295,432,600.00",
+      "variacion": "-1.80%",
+      "variacion_valor": -1.8
+    },
+    {
+      "nemotecnico": "CELSIA",
+      "emisor": "CELSIA",
+      "precio": "3,960.00",
+      "volumen": "7,938,194,900.00",
+      "variacion": "-6.82%",
+      "variacion_valor": -6.82
+    },
+    {
+      "nemotecnico": "PFGRUPOARG",
+      "emisor": "GRUPO ARGOS",
+      "precio": "14,900.00",
+      "volumen": "7,308,381,120.00",
+      "variacion": "-3.87%",
+      "variacion_valor": -3.87
+    },
+    {
+      "nemotecnico": "GRUPOARGOS",
+      "emisor": "GRUPO ARGOS",
+      "precio": "20,000.00",
+      "volumen": "6,521,045,780.00",
+      "variacion": "-4.85%",
+      "variacion_valor": -4.85
     }
   ]
 }
