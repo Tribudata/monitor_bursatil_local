@@ -1,89 +1,89 @@
 {
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
-  "fecha_datos": "2026-12-21",
+  "fecha_datos": "2026-12-22",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-21 21:40",
+  "actualizado": "2026-12-22 15:22",
   "zona_horaria": "America/Bogota",
   "especies": [
     {
       "nemotecnico": "ECOPETROL",
       "emisor": "ECOPETROL",
-      "precio": "2,050.00",
-      "volumen": "49,147,634,895.00",
-      "variacion": "-1.20%",
-      "variacion_valor": -1.2
-    },
-    {
-      "nemotecnico": "PFCIBEST",
-      "emisor": "Grupo Cibest S.A.",
-      "precio": "70,000.00",
-      "volumen": "28,680,170,940.00",
-      "variacion": "2.07%",
-      "variacion_valor": 2.07
+      "precio": "2,130.00",
+      "volumen": "58,939,663,735.00",
+      "variacion": "3.90%",
+      "variacion_valor": 3.9
     },
     {
       "nemotecnico": "CEMARGOS",
       "emisor": "CEMENTOS ARGOS",
-      "precio": "9,990.00",
-      "volumen": "17,022,215,640.00",
-      "variacion": "1.73%",
-      "variacion_valor": 1.73
+      "precio": "10,320.00",
+      "volumen": "22,251,269,740.00",
+      "variacion": "3.30%",
+      "variacion_valor": 3.3
+    },
+    {
+      "nemotecnico": "PFCIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "69,940.00",
+      "volumen": "17,817,261,700.00",
+      "variacion": "-0.09%",
+      "variacion_valor": -0.09
     },
     {
       "nemotecnico": "CIBEST",
       "emisor": "Grupo Cibest S.A.",
-      "precio": "81,400.00",
-      "volumen": "16,951,953,120.00",
-      "variacion": "2.01%",
-      "variacion_valor": 2.01
-    },
-    {
-      "nemotecnico": "GRUPOARGOS",
-      "emisor": "GRUPO ARGOS",
-      "precio": "20,940.00",
-      "volumen": "13,154,248,440.00",
-      "variacion": "4.70%",
-      "variacion_valor": 4.7
-    },
-    {
-      "nemotecnico": "PFGRUPOARG",
-      "emisor": "GRUPO ARGOS",
-      "precio": "15,460.00",
-      "volumen": "9,940,760,400.00",
-      "variacion": "3.76%",
-      "variacion_valor": 3.76
-    },
-    {
-      "nemotecnico": "ICOLCAP",
-      "emisor": "FONDO BURSATIL ISHARES COLCAP",
-      "precio": "22,831.50",
-      "volumen": "9,294,835,214.50",
-      "variacion": "0.22%",
-      "variacion_valor": 0.22
-    },
-    {
-      "nemotecnico": "ISA",
-      "emisor": "ISA INTERCONEXION ELECTRICA",
-      "precio": "26,200.00",
-      "volumen": "5,164,253,420.00",
-      "variacion": "-1.13%",
-      "variacion_valor": -1.13
-    },
-    {
-      "nemotecnico": "PFGRUPSURA",
-      "emisor": "GRUPO SURA",
-      "precio": "56,300.00",
-      "volumen": "4,823,863,940.00",
-      "variacion": "-1.23%",
-      "variacion_valor": -1.23
+      "precio": "80,960.00",
+      "volumen": "6,565,115,440.00",
+      "variacion": "-0.54%",
+      "variacion_valor": -0.54
     },
     {
       "nemotecnico": "GRUPOSURA",
       "emisor": "GRUPO SURA",
-      "precio": "79,000.00",
-      "volumen": "3,381,407,780.00",
-      "variacion": "-2.47%",
-      "variacion_valor": -2.47
+      "precio": "78,300.00",
+      "volumen": "6,234,952,400.00",
+      "variacion": "-0.89%",
+      "variacion_valor": -0.89
+    },
+    {
+      "nemotecnico": "GRUPOARGOS",
+      "emisor": "GRUPO ARGOS",
+      "precio": "21,220.00",
+      "volumen": "4,444,367,540.00",
+      "variacion": "1.34%",
+      "variacion_valor": 1.34
+    },
+    {
+      "nemotecnico": "PFGRUPSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "56,280.00",
+      "volumen": "4,162,239,480.00",
+      "variacion": "-0.04%",
+      "variacion_valor": -0.04
+    },
+    {
+      "nemotecnico": "ICOLCAP",
+      "emisor": "FONDO BURSATIL ISHARES COLCAP",
+      "precio": "22,970.00",
+      "volumen": "3,483,386,275.50",
+      "variacion": "0.61%",
+      "variacion_valor": 0.61
+    },
+    {
+      "nemotecnico": "PFDAVIGRP",
+      "emisor": "Davivienda Group",
+      "precio": "35,680.00",
+      "volumen": "2,148,355,420.00",
+      "variacion": "0.11%",
+      "variacion_valor": 0.11
+    },
+    {
+      "nemotecnico": "PFGRUPOARG",
+      "emisor": "GRUPO ARGOS",
+      "precio": "15,720.00",
+      "volumen": "1,394,381,280.00",
+      "variacion": "1.68%",
+      "variacion_valor": 1.68
     }
   ]
 }
