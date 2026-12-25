@@ -1,89 +1,17 @@
 {
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
-  "fecha_datos": "2026-12-24",
+  "fecha_datos": "2026-12-25",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-24 20:19",
+  "actualizado": "2026-12-25 14:38",
   "zona_horaria": "America/Bogota",
   "especies": [
     {
-      "nemotecnico": "PFCIBEST",
-      "emisor": "Grupo Cibest S.A.",
-      "precio": "70,480.00",
-      "volumen": "14,764,958,020.00",
-      "variacion": "0.69%",
-      "variacion_valor": 0.69
-    },
-    {
-      "nemotecnico": "ECOPETROL",
-      "emisor": "ECOPETROL",
-      "precio": "2,120.00",
-      "volumen": "9,690,074,035.00",
-      "variacion": "0.47%",
-      "variacion_valor": 0.47
-    },
-    {
-      "nemotecnico": "GRUPOSURA",
-      "emisor": "GRUPO SURA",
-      "precio": "84,980.00",
-      "volumen": "3,520,300,120.00",
-      "variacion": "10.54%",
-      "variacion_valor": 10.54
-    },
-    {
-      "nemotecnico": "CIBEST",
-      "emisor": "Grupo Cibest S.A.",
-      "precio": "83,280.00",
-      "volumen": "3,487,836,520.00",
-      "variacion": "1.07%",
-      "variacion_valor": 1.07
-    },
-    {
-      "nemotecnico": "TEVAICOL",
-      "emisor": "FONDO BURSATIL BTG PACTUAL TEVA,[object Object],EQUITY COLOMBIA",
-      "precio": "24,117.50",
-      "volumen": "3,304,571,000.00",
-      "variacion": "-0.43%",
-      "variacion_valor": -0.43
-    },
-    {
-      "nemotecnico": "PFGRUPSURA",
-      "emisor": "GRUPO SURA",
-      "precio": "55,540.00",
-      "volumen": "3,186,563,140.00",
-      "variacion": "-2.56%",
-      "variacion_valor": -2.56
-    },
-    {
-      "nemotecnico": "GRUPOARGOS",
-      "emisor": "GRUPO ARGOS",
-      "precio": "21,060.00",
-      "volumen": "2,117,215,400.00",
-      "variacion": "0.48%",
-      "variacion_valor": 0.48
-    },
-    {
-      "nemotecnico": "CEMARGOS",
-      "emisor": "CEMENTOS ARGOS",
-      "precio": "10,360.00",
-      "volumen": "1,701,172,640.00",
-      "variacion": "0.39%",
-      "variacion_valor": 0.39
-    },
-    {
-      "nemotecnico": "PFGRUPOARG",
-      "emisor": "GRUPO ARGOS",
-      "precio": "16,180.00",
-      "volumen": "1,160,296,420.00",
-      "variacion": "1.13%",
-      "variacion_valor": 1.13
-    },
-    {
-      "nemotecnico": "CELSIA",
-      "emisor": "CELSIA",
-      "precio": "4,020.00",
-      "volumen": "474,621,400.00",
-      "variacion": "2.16%",
-      "variacion_valor": 2.16
+      "nemotecnico": "Hoy es un día no bursátil\n\nNo hay cifras para mostrarte porque no hay movimientos en el mercado.",
+      "emisor": "",
+      "precio": "",
+      "volumen": "",
+      "variacion": "—",
+      "variacion_valor": null
     }
   ]
 }
