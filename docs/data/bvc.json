@@ -1,17 +1,89 @@
 {
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
-  "fecha_datos": "2026-12-27",
+  "fecha_datos": "2026-12-28",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-27 13:16",
+  "actualizado": "2026-12-28 18:41",
   "zona_horaria": "America/Bogota",
   "especies": [
     {
-      "nemotecnico": "Hoy es un día no bursátil\n\nNo hay cifras para mostrarte porque no hay movimientos en el mercado.",
-      "emisor": "",
-      "precio": "",
-      "volumen": "",
-      "variacion": "—",
-      "variacion_valor": null
+      "nemotecnico": "ECOPETROL",
+      "emisor": "ECOPETROL",
+      "precio": "2,145.00",
+      "volumen": "30,632,501,130.00",
+      "variacion": "1.18%",
+      "variacion_valor": 1.18
+    },
+    {
+      "nemotecnico": "PFCIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "70,000.00",
+      "volumen": "26,982,807,440.00",
+      "variacion": "-0.68%",
+      "variacion_valor": -0.68
+    },
+    {
+      "nemotecnico": "PFGRUPOARG",
+      "emisor": "GRUPO ARGOS",
+      "precio": "16,300.00",
+      "volumen": "11,567,519,300.00",
+      "variacion": "0.74%",
+      "variacion_valor": 0.74
+    },
+    {
+      "nemotecnico": "GRUPOSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "77,200.00",
+      "volumen": "9,929,064,120.00",
+      "variacion": "-9.16%",
+      "variacion_valor": -9.16
+    },
+    {
+      "nemotecnico": "CIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "82,980.00",
+      "volumen": "9,002,259,380.00",
+      "variacion": "-0.36%",
+      "variacion_valor": -0.36
+    },
+    {
+      "nemotecnico": "PFGRUPSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "58,400.00",
+      "volumen": "7,484,711,860.00",
+      "variacion": "5.15%",
+      "variacion_valor": 5.15
+    },
+    {
+      "nemotecnico": "PFAVAL",
+      "emisor": "GRUPO AVAL ACCIONES Y VALORES",
+      "precio": "556.00",
+      "volumen": "4,876,795,013.00",
+      "variacion": "-2.11%",
+      "variacion_valor": -2.11
+    },
+    {
+      "nemotecnico": "ICOLCAP",
+      "emisor": "FONDO BURSATIL ISHARES COLCAP",
+      "precio": "23,201.50",
+      "volumen": "4,641,780,751.00",
+      "variacion": "-0.47%",
+      "variacion_valor": -0.47
+    },
+    {
+      "nemotecnico": "CEMARGOS",
+      "emisor": "CEMENTOS ARGOS",
+      "precio": "10,260.00",
+      "volumen": "3,043,836,940.00",
+      "variacion": "-0.97%",
+      "variacion_valor": -0.97
+    },
+    {
+      "nemotecnico": "CELSIA",
+      "emisor": "CELSIA",
+      "precio": "4,035.00",
+      "volumen": "2,776,084,670.00",
+      "variacion": "0.37%",
+      "variacion_valor": 0.37
     }
   ]
 }
