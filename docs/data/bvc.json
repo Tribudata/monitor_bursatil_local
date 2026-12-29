@@ -1,89 +1,89 @@
 {
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
-  "fecha_datos": "2026-12-28",
+  "fecha_datos": "2026-12-29",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-28 22:42",
+  "actualizado": "2026-12-29 16:12",
   "zona_horaria": "America/Bogota",
   "especies": [
     {
       "nemotecnico": "ECOPETROL",
       "emisor": "ECOPETROL",
-      "precio": "2,145.00",
-      "volumen": "30,632,501,130.00",
-      "variacion": "1.18%",
-      "variacion_valor": 1.18
+      "precio": "2,085.00",
+      "volumen": "76,463,695,955.00",
+      "variacion": "-2.80%",
+      "variacion_valor": -2.8
     },
     {
       "nemotecnico": "PFCIBEST",
       "emisor": "Grupo Cibest S.A.",
-      "precio": "70,000.00",
-      "volumen": "26,982,807,440.00",
-      "variacion": "-0.68%",
-      "variacion_valor": -0.68
+      "precio": "69,920.00",
+      "volumen": "20,445,859,280.00",
+      "variacion": "-0.11%",
+      "variacion_valor": -0.11
     },
     {
-      "nemotecnico": "PFGRUPOARG",
-      "emisor": "GRUPO ARGOS",
-      "precio": "16,300.00",
-      "volumen": "11,567,519,300.00",
-      "variacion": "0.74%",
-      "variacion_valor": 0.74
-    },
-    {
-      "nemotecnico": "GRUPOSURA",
-      "emisor": "GRUPO SURA",
-      "precio": "77,200.00",
-      "volumen": "9,929,064,120.00",
-      "variacion": "-9.16%",
-      "variacion_valor": -9.16
-    },
-    {
-      "nemotecnico": "CIBEST",
-      "emisor": "Grupo Cibest S.A.",
-      "precio": "82,980.00",
-      "volumen": "9,002,259,380.00",
-      "variacion": "-0.36%",
-      "variacion_valor": -0.36
-    },
-    {
-      "nemotecnico": "PFGRUPSURA",
-      "emisor": "GRUPO SURA",
-      "precio": "58,400.00",
-      "volumen": "7,484,711,860.00",
-      "variacion": "5.15%",
-      "variacion_valor": 5.15
-    },
-    {
-      "nemotecnico": "PFAVAL",
-      "emisor": "GRUPO AVAL ACCIONES Y VALORES",
-      "precio": "556.00",
-      "volumen": "4,876,795,013.00",
-      "variacion": "-2.11%",
-      "variacion_valor": -2.11
-    },
-    {
-      "nemotecnico": "ICOLCAP",
-      "emisor": "FONDO BURSATIL ISHARES COLCAP",
-      "precio": "23,201.50",
-      "volumen": "4,641,780,751.00",
-      "variacion": "-0.47%",
-      "variacion_valor": -0.47
+      "nemotecnico": "EXITO",
+      "emisor": "EXITO",
+      "precio": "4,700.00",
+      "volumen": "9,204,344,745.00",
+      "variacion": "-0.42%",
+      "variacion_valor": -0.42
     },
     {
       "nemotecnico": "CEMARGOS",
       "emisor": "CEMENTOS ARGOS",
-      "precio": "10,260.00",
-      "volumen": "3,043,836,940.00",
-      "variacion": "-0.97%",
-      "variacion_valor": -0.97
+      "precio": "10,020.00",
+      "volumen": "8,100,189,400.00",
+      "variacion": "-2.34%",
+      "variacion_valor": -2.34
+    },
+    {
+      "nemotecnico": "GEB",
+      "emisor": "GRUPO ENERGIA BOGOTA",
+      "precio": "2,645.00",
+      "volumen": "6,525,190,695.00",
+      "variacion": "1.34%",
+      "variacion_valor": 1.34
+    },
+    {
+      "nemotecnico": "CIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "83,000.00",
+      "volumen": "4,470,080,480.00",
+      "variacion": "0.02%",
+      "variacion_valor": 0.02
     },
     {
       "nemotecnico": "CELSIA",
       "emisor": "CELSIA",
-      "precio": "4,035.00",
-      "volumen": "2,776,084,670.00",
-      "variacion": "0.37%",
-      "variacion_valor": 0.37
+      "precio": "4,085.00",
+      "volumen": "3,618,014,050.00",
+      "variacion": "1.24%",
+      "variacion_valor": 1.24
+    },
+    {
+      "nemotecnico": "PFGRUPSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "58,700.00",
+      "volumen": "2,418,793,220.00",
+      "variacion": "0.51%",
+      "variacion_valor": 0.51
+    },
+    {
+      "nemotecnico": "GRUPOARGOS",
+      "emisor": "GRUPO ARGOS",
+      "precio": "21,400.00",
+      "volumen": "2,046,590,440.00",
+      "variacion": "1.90%",
+      "variacion_valor": 1.9
+    },
+    {
+      "nemotecnico": "GRUPOSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "77,000.00",
+      "volumen": "1,866,117,760.00",
+      "variacion": "-0.26%",
+      "variacion_valor": -0.26
     }
   ]
 }
