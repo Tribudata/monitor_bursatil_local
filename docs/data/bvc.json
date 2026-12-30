@@ -2,88 +2,88 @@
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
   "fecha_datos": "2026-12-29",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-29 16:12",
+  "actualizado": "2026-12-29 20:52",
   "zona_horaria": "America/Bogota",
   "especies": [
     {
       "nemotecnico": "ECOPETROL",
       "emisor": "ECOPETROL",
-      "precio": "2,085.00",
-      "volumen": "76,463,695,955.00",
-      "variacion": "-2.80%",
-      "variacion_valor": -2.8
+      "precio": "2,090.00",
+      "volumen": "76,975,541,135.00",
+      "variacion": "-2.56%",
+      "variacion_valor": -2.56
     },
     {
       "nemotecnico": "PFCIBEST",
       "emisor": "Grupo Cibest S.A.",
-      "precio": "69,920.00",
-      "volumen": "20,445,859,280.00",
-      "variacion": "-0.11%",
-      "variacion_valor": -0.11
+      "precio": "70,100.00",
+      "volumen": "24,717,613,080.00",
+      "variacion": "0.14%",
+      "variacion_valor": 0.14
     },
     {
       "nemotecnico": "EXITO",
       "emisor": "EXITO",
-      "precio": "4,700.00",
-      "volumen": "9,204,344,745.00",
-      "variacion": "-0.42%",
-      "variacion_valor": -0.42
+      "precio": "4,715.00",
+      "volumen": "9,345,794,745.00",
+      "variacion": "-0.11%",
+      "variacion_valor": -0.11
     },
     {
       "nemotecnico": "CEMARGOS",
       "emisor": "CEMENTOS ARGOS",
-      "precio": "10,020.00",
-      "volumen": "8,100,189,400.00",
-      "variacion": "-2.34%",
-      "variacion_valor": -2.34
+      "precio": "10,000.00",
+      "volumen": "9,095,069,400.00",
+      "variacion": "-2.53%",
+      "variacion_valor": -2.53
     },
     {
       "nemotecnico": "GEB",
       "emisor": "GRUPO ENERGIA BOGOTA",
-      "precio": "2,645.00",
-      "volumen": "6,525,190,695.00",
-      "variacion": "1.34%",
-      "variacion_valor": 1.34
+      "precio": "2,640.00",
+      "volumen": "6,579,076,445.00",
+      "variacion": "1.15%",
+      "variacion_valor": 1.15
     },
     {
       "nemotecnico": "CIBEST",
       "emisor": "Grupo Cibest S.A.",
-      "precio": "83,000.00",
-      "volumen": "4,470,080,480.00",
-      "variacion": "0.02%",
-      "variacion_valor": 0.02
+      "precio": "82,020.00",
+      "volumen": "6,162,153,080.00",
+      "variacion": "-1.16%",
+      "variacion_valor": -1.16
     },
     {
       "nemotecnico": "CELSIA",
       "emisor": "CELSIA",
       "precio": "4,085.00",
-      "volumen": "3,618,014,050.00",
+      "volumen": "3,699,754,900.00",
       "variacion": "1.24%",
       "variacion_valor": 1.24
+    },
+    {
+      "nemotecnico": "GRUPOARGOS",
+      "emisor": "GRUPO ARGOS",
+      "precio": "21,440.00",
+      "volumen": "2,734,814,440.00",
+      "variacion": "2.10%",
+      "variacion_valor": 2.1
     },
     {
       "nemotecnico": "PFGRUPSURA",
       "emisor": "GRUPO SURA",
       "precio": "58,700.00",
-      "volumen": "2,418,793,220.00",
+      "volumen": "2,568,302,120.00",
       "variacion": "0.51%",
       "variacion_valor": 0.51
     },
     {
-      "nemotecnico": "GRUPOARGOS",
-      "emisor": "GRUPO ARGOS",
-      "precio": "21,400.00",
-      "volumen": "2,046,590,440.00",
-      "variacion": "1.90%",
-      "variacion_valor": 1.9
-    },
-    {
-      "nemotecnico": "GRUPOSURA",
-      "emisor": "GRUPO SURA",
-      "precio": "77,000.00",
-      "volumen": "1,866,117,760.00",
-      "variacion": "-0.26%",
-      "variacion_valor": -0.26
+      "nemotecnico": "ISA",
+      "emisor": "ISA INTERCONEXION ELECTRICA",
+      "precio": "25,100.00",
+      "volumen": "2,265,177,060.00",
+      "variacion": "-1.95%",
+      "variacion_valor": -1.95
     }
   ]
 }
