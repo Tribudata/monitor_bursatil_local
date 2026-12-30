@@ -1,89 +1,89 @@
 {
   "fuente": "https://www.bvc.com.co/mercado-local-en-linea?tab=renta-variable_mercado-local",
-  "fecha_datos": "2026-12-29",
+  "fecha_datos": "2026-12-30",
   "origen_fecha": "selector de la BVC",
-  "actualizado": "2026-12-29 20:52",
+  "actualizado": "2026-12-30 15:36",
   "zona_horaria": "America/Bogota",
   "especies": [
     {
-      "nemotecnico": "ECOPETROL",
-      "emisor": "ECOPETROL",
-      "precio": "2,090.00",
-      "volumen": "76,975,541,135.00",
-      "variacion": "-2.56%",
-      "variacion_valor": -2.56
-    },
-    {
-      "nemotecnico": "PFCIBEST",
-      "emisor": "Grupo Cibest S.A.",
-      "precio": "70,100.00",
-      "volumen": "24,717,613,080.00",
-      "variacion": "0.14%",
-      "variacion_valor": 0.14
-    },
-    {
-      "nemotecnico": "EXITO",
-      "emisor": "EXITO",
-      "precio": "4,715.00",
-      "volumen": "9,345,794,745.00",
-      "variacion": "-0.11%",
-      "variacion_valor": -0.11
-    },
-    {
-      "nemotecnico": "CEMARGOS",
-      "emisor": "CEMENTOS ARGOS",
-      "precio": "10,000.00",
-      "volumen": "9,095,069,400.00",
-      "variacion": "-2.53%",
-      "variacion_valor": -2.53
-    },
-    {
-      "nemotecnico": "GEB",
-      "emisor": "GRUPO ENERGIA BOGOTA",
-      "precio": "2,640.00",
-      "volumen": "6,579,076,445.00",
-      "variacion": "1.15%",
-      "variacion_valor": 1.15
-    },
-    {
-      "nemotecnico": "CIBEST",
-      "emisor": "Grupo Cibest S.A.",
-      "precio": "82,020.00",
-      "volumen": "6,162,153,080.00",
-      "variacion": "-1.16%",
-      "variacion_valor": -1.16
-    },
-    {
-      "nemotecnico": "CELSIA",
-      "emisor": "CELSIA",
-      "precio": "4,085.00",
-      "volumen": "3,699,754,900.00",
-      "variacion": "1.24%",
-      "variacion_valor": 1.24
-    },
-    {
-      "nemotecnico": "GRUPOARGOS",
-      "emisor": "GRUPO ARGOS",
-      "precio": "21,440.00",
-      "volumen": "2,734,814,440.00",
-      "variacion": "2.10%",
-      "variacion_valor": 2.1
+      "nemotecnico": "GRUPOSURA",
+      "emisor": "GRUPO SURA",
+      "precio": "81,700.00",
+      "volumen": "15,812,378,800.00",
+      "variacion": "6.16%",
+      "variacion_valor": 6.16
     },
     {
       "nemotecnico": "PFGRUPSURA",
       "emisor": "GRUPO SURA",
       "precio": "58,700.00",
-      "volumen": "2,568,302,120.00",
-      "variacion": "0.51%",
-      "variacion_valor": 0.51
+      "volumen": "13,403,050,980.00",
+      "variacion": "-%",
+      "variacion_valor": null
     },
     {
-      "nemotecnico": "ISA",
-      "emisor": "ISA INTERCONEXION ELECTRICA",
-      "precio": "25,100.00",
-      "volumen": "2,265,177,060.00",
-      "variacion": "-1.95%",
-      "variacion_valor": -1.95
+      "nemotecnico": "PFCIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "71,000.00",
+      "volumen": "13,273,539,660.00",
+      "variacion": "1.28%",
+      "variacion_valor": 1.28
+    },
+    {
+      "nemotecnico": "ECOPETROL",
+      "emisor": "ECOPETROL",
+      "precio": "2,130.00",
+      "volumen": "9,136,505,095.00",
+      "variacion": "1.91%",
+      "variacion_valor": 1.91
+    },
+    {
+      "nemotecnico": "CIBEST",
+      "emisor": "Grupo Cibest S.A.",
+      "precio": "83,500.00",
+      "volumen": "5,417,901,640.00",
+      "variacion": "1.80%",
+      "variacion_valor": 1.8
+    },
+    {
+      "nemotecnico": "PFDAVIGRP",
+      "emisor": "Davivienda Group",
+      "precio": "34,800.00",
+      "volumen": "4,162,790,060.00",
+      "variacion": "-0.17%",
+      "variacion_valor": -0.17
+    },
+    {
+      "nemotecnico": "CEMARGOS",
+      "emisor": "CEMENTOS ARGOS",
+      "precio": "9,900.00",
+      "volumen": "3,711,933,620.00",
+      "variacion": "-1.00%",
+      "variacion_valor": -1.0
+    },
+    {
+      "nemotecnico": "EXITO",
+      "emisor": "EXITO",
+      "precio": "4,720.00",
+      "volumen": "2,047,325,725.00",
+      "variacion": "0.11%",
+      "variacion_valor": 0.11
+    },
+    {
+      "nemotecnico": "GRUPOARGOS",
+      "emisor": "GRUPO ARGOS",
+      "precio": "21,620.00",
+      "volumen": "1,960,291,980.00",
+      "variacion": "0.84%",
+      "variacion_valor": 0.84
+    },
+    {
+      "nemotecnico": "GEB",
+      "emisor": "GRUPO ENERGIA BOGOTA",
+      "precio": "2,615.00",
+      "volumen": "1,805,067,555.00",
+      "variacion": "-0.95%",
+      "variacion_valor": -0.95
     }
   ]
 }
